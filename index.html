@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#08111f" />
+  <title>CyberMaxxing — URL Threat Scanner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="CyberMaxxing home"><span class="brand-mark">C<span>.</span></span><span>CYBER<span class="brand-light">MAXXING</span></span></a>
+    <div class="top-right"><span class="live-dot"></span><span>THREAT INTELLIGENCE <b>ONLINE</b></span><span class="top-sep"></span><span class="utc" id="clock">--:--:-- UTC</span></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> WEB SECURITY / URL ANALYSIS</div>
+      <h1>Know before<br />you <em>click.</em></h1>
+      <p class="lede">Periksa tautan mencurigakan dengan threat intelligence dan analisis keamanan URL.</p>
+      <form id="scan-form" class="scan-form">
+        <div class="input-wrap"><span class="link-icon">↗</span><input id="url-input" type="text" placeholder="Tempel URL untuk diperiksa..." autocomplete="url" spellcheck="false" aria-label="URL yang akan dipindai" required /><button id="clear-btn" class="clear-btn" type="button" aria-label="Hapus URL">×</button></div>
+        <button id="scan-btn" class="scan-btn" type="submit"><span class="scan-label">ANALYZE URL</span><span class="arrow">↗</span></button>
+      </form>
+      <div class="form-meta"><span><i class="shield">◇</i> Hasil berbasis threat intelligence</span><span class="meta-right">Tidak menyimpan URL yang diperiksa</span></div>
+      <div id="error" class="error" role="alert"></div>
+    </section>
+
+    <section id="result" class="result hidden" aria-live="polite">
+      <div class="result-head"><div class="result-title"><span class="result-icon">◎</span><div><div class="section-kicker">SCAN REPORT</div><h2>Hasil analisis</h2></div></div><span id="scan-time" class="scan-time">--:--:--</span></div>
+      <div id="status-card" class="status-card"><div class="status-main"><div id="status-symbol" class="status-symbol">✓</div><div><div id="status-label" class="status-label">AMAN</div><div id="status-detail" class="status-detail">Tidak ditemukan indikasi ancaman.</div></div></div><div class="confidence"><span>CONFIDENCE</span><strong id="confidence">—</strong></div></div>
+      <div class="url-row"><span>URL DIPERIKSA</span><code id="scanned-url"></code><button id="copy-btn" title="Salin URL" aria-label="Salin URL">▢</button></div>
+      <div class="findings-head"><span>TEMUAN</span><span id="finding-count">0 ITEM</span></div>
+      <ul id="reasons" class="reasons"></ul>
+      <div class="report-foot"><span class="source-mark">◈</span><span id="source-label">LOCAL HEURISTIC ANALYSIS</span><span class="report-foot-right">CYBERMAXXING SCANNER <b>v1.0</b></span></div>
+    </section>
+
+    <section class="trust-row"><div class="trust-item"><span class="trust-num">01</span><div><b>Threat intelligence</b><small>Deteksi database ancaman</small></div></div><div class="trust-item"><span class="trust-num">02</span><div><b>Analisis URL</b><small>Periksa pola yang berisiko</small></div></div><div class="trust-item"><span class="trust-num">03</span><div><b>Privasi utama</b><small>URL tidak disimpan</small></div></div></section>
+    <footer><span>CYBERMAXXING <span class="copyright">© 2026</span></span><span>STAY SHARP. STAY SECURE.</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
